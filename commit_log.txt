@@ -2,3 +2,17 @@
 # Source: frontend-ssr (rajshahi-flare-with-v5)
 # Started: 2026-07-16 14:25:04
 
+
+# frontend-ssr / rajshahi-flare-with-v5 — 2026-07-16 14:25:11
+7440a5e - Enhance Supercards functionality and documentation for product categories and notifications. (imtyaz)
+4f6a7e5 - Update Supercards documentation to clarify product visibility rules. (imtyaz)
+2c2332c - Enhance product management and navigation in Supercards integration. (imtyaz)
+782e5ab - Enhance product categorization and type resolution in Supercards integration. (imtyaz)
+fb6511c - Refactor product management to utilize system tags for approval and status updates. (imtyaz)
+a46b051 - Remove ITC_STOREFRONT_BECOME_SELLER_ENABLED references and update related components. (imtyaz)
+6f639d4 - Remove ITC_STOREFRONT_SELLER_ENABLED references and update related documentation and routes. (imtyaz)
+87c0965 - Refactor user preference handling and enhance storefront documentation. (imtyaz)
+12d99f5 - Enhance storefront boot process and clean up unused imports. (imtyaz)
+a8e5c6a - Update seeder references and optional environment variables in Supercards documentation. (imtyaz)
+842c09d - Update storefront configuration and permissions for Supercards integration. (imtyaz)
+8085f71 - Integrate storefront with Supercards ecommerce-preview API. (imtyaz)
